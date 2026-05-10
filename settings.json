@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "JRAOFFICIALNO.aternos.me:43765",
+    "ip": "JRAOFFICIALNO.aternos.me",
     "port": 43765,
     "version": "1.21.11",
     "try-creative": false
