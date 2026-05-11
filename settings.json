@@ -13,7 +13,7 @@
   },
   "position": {
     "enabled": true,
-    "x": 0,
+    "x": 30000000,
     "y": 100,
     "z": 0
   },
@@ -33,7 +33,6 @@
       "messages": [
         "I Hate Matthew",
         "I love Matthew",
-        "I like to play with Jaren Almonte!"
       ]
     },
     "chat-log": true,
